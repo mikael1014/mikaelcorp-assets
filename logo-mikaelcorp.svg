@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <!-- Logo Mikael Corp — monogramme MC : le M dans un anneau-C -->
+  <defs>
+    <linearGradient id="gradC" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7FB3F5"/>
+      <stop offset="1" stop-color="#1E6FE8"/>
+    </linearGradient>
+    <linearGradient id="gradM" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#0A2E6E"/>
+      <stop offset="1" stop-color="#1E6FE8"/>
+    </linearGradient>
+  </defs>
+  <!-- C : arc ouvert à droite -->
+  <path d="M 96.0 34.8 A 44 44 0 1 0 96.0 85.2"
+        fill="none" stroke="url(#gradC)" stroke-width="10" stroke-linecap="round"/>
+  <!-- M : polyligne géométrique -->
+  <polyline points="40,76 40,46 60,64 80,46 80,76"
+            fill="none" stroke="url(#gradM)" stroke-width="9"
+            stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
